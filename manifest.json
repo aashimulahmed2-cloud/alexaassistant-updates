@@ -1,7 +1,7 @@
 {
-  "commit": "8ee932e524c9422312ddd24ecdfc0a6840dc5064",
-  "version": "build-45",
+  "commit": "ccbe72e395cd704a59e5a7ff0774628eddccb51e",
+  "version": "build-48",
   "apkUrl": "https://github.com/aashimulahmed2-cloud/alexaassistant-updates/releases/download/apk-latest/app-debug.apk",
-  "sha256": "cf6bcbd5c2655e82647c3981e0a20dff8adeb45505b12e6035e1f059190f2523",
+  "sha256": "41b1505c132e0bde0ad77180740fcd096ad78c0162aa5a0b55a61bd892b49512",
   "size": 222092910
 }
